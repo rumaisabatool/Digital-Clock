@@ -1,0 +1,22 @@
+body {
+  background-image: linear-gradient(to right, #a18cd1 0%, #fbc2eb 100%);
+  margin: 0;
+  padding: 0;
+}
+#clock {
+  width: 350px;
+  margin-top: 15%;
+  margin-left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 4em;
+  font-family: "Stardos Stencil", cursive;
+  text-align: center;
+  padding: 15px;
+}
+
+.drop-shadow {
+  background: rgba(188, 143, 143, 0.4);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 0, 0, 0.1) inset,
+    0 15px 10px -10px rgba(0, 0, 0, 0.5), 0 1px 4px rgba(0, 0, 0, 0.3),
+    0 0 40px rgba(0, 0, 0, 0.1) inset;
+}
